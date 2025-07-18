@@ -1,0 +1,13 @@
+^FX Autor: Manuel Hernandez Ble ^FS
+^FX Fecha creacion: 18-07-2025 ^FS
+^FX Fecha actualizacion: 18-07-2025 ^FS
+^FX DESCRIPCION: Código de DUN-14 ^FS
+
+
+^XA
+^FO100,100^BY5,3
+^B2N,250,N,N,N
+^FD17501008082130^FS
+^FO35,85^GB805,280,15^FS
+^FO115,380^AB,44,28^FD1 75 01008 08213 0^FS
+^XZ
