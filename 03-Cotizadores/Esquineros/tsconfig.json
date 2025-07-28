@@ -1,12 +1,14 @@
 {
   "compilerOptions": {
     "target": "ES2020",
-    "module": "none",
+    "lib": ["es6", "es5", "es7", "dom"],
+   "module": "commonjs",
     "outDir": "build",
     "rootDir": "src",
     "strict": true,
     "noImplicitAny": false,
     "types": ["google-apps-script"],
        "skipLibCheck": true
-  }
+  },
+  "exclude": ["node_modules", "build"]
 }

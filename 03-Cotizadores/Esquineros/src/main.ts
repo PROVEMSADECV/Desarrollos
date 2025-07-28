@@ -3,6 +3,8 @@ Link de Google Sheet = https://docs.google.com/spreadsheets/d/1B4yj2yPZwykktiJKX
 
 http://localhost:54249/?code=4/0AVMBsJhiZYfqARzp3udk6ZRDNAIwWH1-NiznTOiaHHwQD1mMBPGrPblMVLT_ANgckMRVXA&scope=email%20profile%20https://www.googleapis.com/auth/logging.read%20https://www.googleapis.com/auth/service.management%20https://www.googleapis.com/auth/cloud-platform%20https://www.googleapis.com/auth/script.webapp.deploy%20https://www.googleapis.com/auth/script.deployments%20https://www.googleapis.com/auth/script.projects%20https://www.googleapis.com/auth/drive.metadata.readonly%20https://www.googleapis.com/auth/drive.file%20https://www.googleapis.com/auth/userinfo.profile%20https://www.googleapis.com/auth/userinfo.email%20openid&authuser=0&hd=provem.com&prompt=consent
 */
+
+
 const SHEET_NAME = 'CLIENTE';
 
 function getSheet(): GoogleAppsScript.Spreadsheet.Sheet {

@@ -5,6 +5,8 @@ exports.createRecord = createRecord;
 exports.readRecords = readRecords;
 exports.updateRecord = updateRecord;
 exports.deleteRecord = deleteRecord;
+exports.calculateWeight = calculateWeight;
+exports.calculateml = calculateml;
 /*ID = 1YoWyhjMgse_HOOTUrHoOPBV7Ed0qShHvrEGgS957MIMIaEDLyBU3xuRZ
 Link de Google Sheet = https://docs.google.com/spreadsheets/d/1B4yj2yPZwykktiJKX4phYLyoxcvQZQZQiKXb5iw5hmc/edit?gid=928652619#gid=928652619
 
@@ -53,4 +55,20 @@ function deleteRecord(id) {
         }
     }
     return false;
+}
+function calculateWeight(alaA, AlaB, calibre, longitud) {
+    const data = 39.37 * (alaA + AlaB) * (calibre / 1e3) * .012 * longitud / 1e3;
+    return data;
+}
+function calculateml(longitud, cantidad, udm) {
+    const data = 0;
+    switch (udm) {
+        case udm:
+            1;
+            const data = longitud * cantidad;
+            break;
+        default:
+            break;
+    }
+    return data;
 }
