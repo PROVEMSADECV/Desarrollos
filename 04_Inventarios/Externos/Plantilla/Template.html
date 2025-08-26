@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <base target="_top">
+  </head>
+  <body style=”text-align: justify;”>
+   
+   <p>
+    Hola Buen día ¡Equipo PROVEM!, 
+   </p>
+   
+    <p>
+    El sistema automático de Inventario Físico de <strong> <?= inventory.Plant ?>, </strong>  
+     segmento: <strong> <?= inventory.Segment ?> </strong> ha concluido <strong> EXITOSAMENTE</strong>.<br>
+    La validación del sistema considera las etiquetas escaneadas y el conteo de las tarimas manuales. 
+   <p>
+    
+   <p>
+   Información Obtenida <strong> "Etiquetas escaneadas vs Tarimas Manuales" </strong>  : <br>
+    <strong> Planta: </strong> <?= inventory.Plant ?> <br>
+    <strong> Segmento: </strong> <?= inventory.Segment ?> <br>
+    <strong> Confiabilidad: </strong> <?= inventory.porcentaje ?> % <br>
+    <p>
+    
+    <p>
+     Información Obtenida <strong>"Concentrado IF vs Concentrado PROVEM MANUFACTURING"</strong>  : <br>
+    <strong>Confiabilidad Neta [%]: </strong> <?= inventoryOdoo.cn ?> <br>
+    <strong>Confiabilidad Absoluta [%]: </strong> <?=  inventoryOdoo.ca ?> <br>
+    <p>
+    
+    <p>
+    <strong>Acceso Directo: </strong> <?= inventory.urlfile ?>  <br>
+    </p>
+    
+    <p>Servicio Automático de inventarios PROVEM MANUFACTURING</p>
+    
+  </body>
+</html>
+
+
+
+
