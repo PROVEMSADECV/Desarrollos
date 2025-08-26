@@ -1,4 +1,6 @@
 "use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.default = MyApp;
 const SHEET_NAME = 'Sheet1';
 // Crear
 function createRow() {
@@ -50,3 +52,4 @@ function calculateTotalWeight(peso, cantidad, udm) {
     }
     return data;
 }
+

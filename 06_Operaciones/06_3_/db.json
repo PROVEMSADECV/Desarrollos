@@ -1,0 +1,32 @@
+{
+    "PROVEM": {
+        "exec": {
+            "db": "odoo",
+            "url": "http://104.154.245.17:80/jsonrpc",
+            "user": "admin",
+            "pass": "L0sB0ng0l4"
+        },
+        "dev": {
+            "db": "odoo",
+            "url": "http://104.154.245.17:80/jsonrpc",
+            "user": "admin",
+            "pass": "L0sB0ng0l4"
+        }
+    },
+    "PM":{
+        "exec": {
+            "db": "alesco13",
+            "url": "http://104.154.199.47:8013/jsonrpc",
+            "user": "admin",
+            "pass": "admin031221"
+        },
+        "dev": {
+            "db": "pruebas",
+            "url": "http://104.154.199.47:8013/jsonrpc",
+            "user": "admin",
+            "pass": "G1zm0"
+        }
+    }
+
+    
+}
