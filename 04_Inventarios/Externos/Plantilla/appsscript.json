@@ -1,0 +1,21 @@
+{
+  "timeZone": "America/Mexico_City",
+  "dependencies": {
+    "enabledAdvancedServices": [{
+      "userSymbol": "Drive",
+      "serviceId": "drive",
+      "version": "v2"
+    }, {
+      "userSymbol": "DriveActivity",
+      "serviceId": "driveactivity",
+      "version": "v2"
+    }],
+    "libraries": [{
+      "userSymbol": "OdooAPI2",
+      "libraryId": "1EWtYLqR4phkUVfnr-VfPTo7TI8TzRvDaLNKmqyCTknSF1QPoArbHy53x",
+      "version": "4"
+    }]
+  },
+  "exceptionLogging": "STACKDRIVER",
+  "runtimeVersion": "V8"
+}
