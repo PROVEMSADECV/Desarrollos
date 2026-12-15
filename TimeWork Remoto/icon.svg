@@ -1,0 +1,19 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="TimeWork">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f766e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#134e4a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#bg)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="128" cy="128" r="58"/>
+    <circle cx="128" cy="128" r="46" stroke-width="3" opacity="0.35"/>
+    <path d="M128 92 L128 128 L152 144" stroke-width="10"/>
+    <path d="M128 70 L128 78" stroke-width="5" opacity="0.8"/>
+    <path d="M128 178 L128 186" stroke-width="5" opacity="0.8"/>
+    <path d="M70 128 L78 128" stroke-width="5" opacity="0.8"/>
+    <path d="M178 128 L186 128" stroke-width="5" opacity="0.8"/>
+  </g>
+  <circle cx="128" cy="128" r="5" fill="#ffffff"/>
+</svg>
