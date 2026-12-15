@@ -1,8 +1,8 @@
-name: Deploy TimeWork Remoto desde production
+name: Deploy carpeta TW
 
 on:
   push:
-    branches: ["production"]
+    branches: ["main"]
 
 permissions:
   contents: read
@@ -22,10 +22,10 @@ jobs:
       - name: Configurar Pages
         uses: actions/configure-pages@v5
 
-      - name: Subir carpeta TimeWork Remoto
+      - name: Subir carpeta TW
         uses: actions/upload-pages-artifact@v3
         with:
-          path: './TimeWork Remoto'
+          path: './TW'
 
       - name: Desplegar en GitHub Pages
         id: deployment
