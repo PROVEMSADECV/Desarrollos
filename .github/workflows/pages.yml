@@ -1,0 +1,32 @@
+name: Deploy TimeWork Remoto desde production
+
+on:
+  push:
+    branches: ["production"]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configurar Pages
+        uses: actions/configure-pages@v5
+
+      - name: Subir carpeta TimeWork Remoto
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: './TimeWork Remoto'
+
+      - name: Desplegar en GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
